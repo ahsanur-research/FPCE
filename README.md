@@ -1,5 +1,7 @@
 # FPCE
 
+This README file describes the code and experiments done for the paper "[A Fast Exact Algorithm to Enumerate Maximal Pseudo-cliques in Large Sparse Graphs](https://dl.acm.org/doi/10.1145/3637528.3672066)" published in SIGKDD 2024 conference.
+
 **SYSTEM REQUIREMENTS:**
 * Operating System: Linux (we are using Ubuntu version 20.04)
 * Java (we are using openjdk version 11.0.22) – to run ClusterONE
